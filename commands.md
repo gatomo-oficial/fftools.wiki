@@ -46,6 +46,19 @@ fftools gif -i video.mp4 output.gif
 fftools gif -i video.mp4 --scale 50 output.gif
 ```
 
+### `scale` (`s`)
+- Requires value
+Scales video resolution by percentage.
+
+**Examples**
+```sh
+# Reduce size (-50%)
+fftools scale -i video.mp4 output.mp4 50
+
+# Enlarge size (+50%)
+fftools scale -i video.mp4 output.mp4 150
+```
+
 ### `volume` (`v`)
 - Requires value
 Set audio volume level. Value syntax is decibels or percentage.
@@ -63,37 +76,26 @@ fftools volume -i audio.mp3 output.mp3 10dB
 - Requires two inputs
 Merge two input files. Useful for merge video and audio.
 By default, the two inputs are trimmed to the shortest one. You can override it with `notrim` flag.
+The first input must be the audio and the second the video.
 
 **Examples**
 ```sh
-# merge
-fftools -i video.mp4 output.mp4
+# Merging video and audio
+fftools merge -i audio.mp3 -i video.mp4 output.mp4
 
 # Avoid trim
-fftools -i video.mp4 output.mp4
+fftools merge -i audio.mp3 -i video.mp4 output.mp4 --notrim
 ```
 
-### `` (``)
+### `fps`
 - Requires value
+Set framerate.
 
 **Example**
 ```sh
-fftools -i video.mp4 output.mp4
+fftools fps -i video.mp4 output.mp4 20
 ```
 
-### `` (``)
-- Requires value
-
-**Example**
-```sh
-fftools -i video.mp4 output.mp4
-```
-
-### `` (``)
-- Requires value
-
-**Example**
-```sh
-fftools -i video.mp4 output.mp4
-```
+### `free` (`f`)
+Free command that doesn't require any flag or value. Useful for use options and flags as you like.
 
