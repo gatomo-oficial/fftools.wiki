@@ -10,5 +10,5 @@
 </h3>
 
 <h3 align="center">
-  <a href="https://github.com/gatomo-oficial/fftools/sway/wiki/options-and-flags">Options and flags</a>
+  <a href="https://github.com/gatomo-oficial/fftools/wiki/options-and-flags">Options and flags</a>
 </h3>
